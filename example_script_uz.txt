@@ -1,0 +1,10 @@
+# Example Uzbek script for make_voiceover.py. Lines starting with # are not spoken.
+# A blank line starts a new paragraph (used for pauses with --pause-ms).
+
+Osmon nega koʻk? Javob sizni hayratda qoldiradi.
+
+Quyosh nuri oq koʻrinadi, lekin u aslida koʻp ranglardan iborat. Havo zarralari koʻk rangni boshqalaridan koʻproq sochadi, shuning uchun osmonga qarasak, koʻk rangni koʻramiz.
+
+Kechqurun esa quyosh pastga tushadi. Nur uzoqroq yoʻl bosadi, koʻk rang yoʻqoladi, va osmon qizil hamda toʻq sariq tusga kiradi.
+
+Endi osmonga qaraganingizda, bu sirni eslang. Gʻoyaning oʻzi shu: kichik zarralar katta goʻzallik yaratadi.
