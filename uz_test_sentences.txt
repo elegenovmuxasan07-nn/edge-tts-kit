@@ -1,0 +1,19 @@
+# Uzbek test sentences, one per line. Lines starting with # are ignored.
+# Edit freely. Sentences get ids s01, s02, ... in order.
+# The letters oʻ and gʻ are written with the modifier letter ʻ (U+02BB).
+# The generator can also try the ASCII ' and the curly ’ spellings (see README).
+#
+# s01: control sentence, no oʻ / gʻ
+Salom, bugun yangi video tayyorlaymiz.
+# s02: oʻ and goʻ
+Oʻzbekiston Markaziy Osiyodagi goʻzal mamlakat.
+# s03: Gʻ, oʻ, gʻ
+Gʻoya oʻylashdan boshlanadi, gʻalaba esa harakatdan keladi.
+# s04: koʻk with a question mark (hook-style intonation)
+Osmon nega koʻk? Javob sizni hayratda qoldiradi.
+# s05: toʻrt, doʻst, bogʻ, oʻyin
+Toʻrtta doʻst bogʻda choy ichib, oʻyin oʻynadi.
+# s06: Oʻ at the start of words, gʻayrat
+Oʻqituvchi kitobni oʻqib berdi, oʻquvchilar esa gʻayrat bilan tingladi.
+# s07: togʻ, koʻk, qoʻl
+Togʻlar oq qor bilan qoplangan, koʻkda quyosh porlayapti.
